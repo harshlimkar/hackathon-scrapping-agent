@@ -1,0 +1,30 @@
+# HTTP / Scraping
+requests
+beautifulsoup4
+lxml==5.2.1
+
+# Selenium
+selenium
+webdriver-manager
+
+# OCR
+pytesseract
+Pillow==10.2.0   # IMPORTANT FIX
+
+# Data validation
+pydantic
+
+# Rich terminal output
+rich
+
+# Retry logic
+tenacity
+
+# Env variables
+python-dotenv
+
+# LLM
+groq
+
+# Testing
+pytest

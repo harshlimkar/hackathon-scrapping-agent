@@ -1,0 +1,5 @@
+platform,name,organizer,email,phone,source,confidence,url,strategies_tried,cycle_count
+knowafest,Code Culture 2k26,KLN College of Engineering,"['9790406458', '76049 96450', '90251 10743', '80564 93789', '76678 55896']",9790406458,direct,0.9,https://www.knowafest.com/explore/events/2026/04/1302-code-culture-2k26-kln-college-engineering-hackathon-sivagangai,direct_extraction,1
+knowafest,CodeCarnival 2k26,SIMATS Engineering,,7904775513,direct,0.75,https://www.knowafest.com/explore/events/2026/03/2903-codecarnival-2k26-simats-engineering-hackathon-chennai,"direct_extraction, description_analysis, pattern_inference, poster_ocr",4
+knowafest,MAKE-A-THON 7.0,Sri Venkateswara College of Engineering Sriperumbudur,ecea@svce.ac.in,9841092274,direct,0.9,https://www.knowafest.com/explore/events/2026/04/0406-make-a-thon-7-0-sri-venkateswara-college-engineering-sriperumbudur-hackathon,direct_extraction,1
+knowafest,HACKHUSTLE 2.0,Saveetha Engineering College,EmailJoin,+91 9959277466,direct,0.75,https://www.knowafest.com/explore/events/2026/03/1384-hackhustle-2-0-saveetha-engineering-college-hackathon-chennai,"direct_extraction, description_analysis",2
