@@ -14,6 +14,7 @@ from agent.orchestrator import HackathonAgent
 from config.settings import OUTPUT_DIR, PLATFORM_URLS
 from utils.logger import get_logger
 from utils.models import AgentInput
+from utils.location_filter import is_tamil_nadu_hackathon
 
 log = get_logger("platform_runner")
 
@@ -47,8 +48,17 @@ class PlatformRunner:
             log.info("Scraping platform: %s (max=%d)", platform.upper(), max_per_platform)
             try:
                 scraper = _load_scraper(platform)
-                hackathons = scraper.get_hackathons(max_items=max_per_platform)
-                all_hackathons.extend(hackathons)
+                # Over-fetch to compensate for Tamil Nadu filtering and to
+                # keep enough upcoming events after pruning non-TN items.
+                requested = max(max_per_platform * 6, max_per_platform, 20)
+                hackathons = scraper.get_hackathons(max_items=requested)
+                filtered = [h for h in hackathons if self._is_tn(h)]
+                kept = filtered[:max_per_platform]
+                log.info(
+                    "%s: scraped=%d filtered_tn=%d kept=%d",
+                    platform.upper(), len(hackathons), len(filtered), len(kept)
+                )
+                all_hackathons.extend(kept)
             except Exception as exc:
                 log.error("Scraper failed for %s: %s", platform, exc, exc_info=True)
 
@@ -57,6 +67,15 @@ class PlatformRunner:
             return []
 
         return self._extract_all(all_hackathons, workers)
+
+    @staticmethod
+    def _is_tn(hackathon: Dict) -> bool:
+        return is_tamil_nadu_hackathon(
+            hackathon.get("name", ""),
+            hackathon.get("description", ""),
+            hackathon.get("page_text", ""),
+            hackathon.get("url", ""),
+        )
 
     def _extract_all(self, hackathons: List[Dict], workers: int) -> List[Dict]:
         def _process_one(hackathon: Dict) -> Dict:

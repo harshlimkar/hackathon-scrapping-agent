@@ -45,6 +45,36 @@ PLATFORM_URLS = {
     "devfolio": "https://devfolio.co/hackathons",
 }
 
+# Default count for scrape mode. Can be overridden by CLI --max.
+DEFAULT_SCRAPE_MAX = int(os.getenv("DEFAULT_SCRAPE_MAX", "100"))
+
+# Tamil Nadu focused discovery keywords.
+TAMIL_NADU_LOCATION_KEYWORDS = (
+    "tamil nadu",
+    "chennai",
+    "coimbatore",
+    "madurai",
+    "tiruchirappalli",
+    "trichy",
+    "salem",
+    "vellore",
+    "erode",
+    "tirunelveli",
+    "thanjavur",
+    "kanyakumari",
+    "cuddalore",
+    "tiruppur",
+    "hosur",
+    "theni",
+    "namakkal",
+    "dindigul",
+    "karur",
+    "thoothukudi",
+    "tuticorin",
+    "ooty",
+    "udhagamandalam",
+)
+
 REQUEST_TIMEOUT = int(os.getenv("REQUEST_TIMEOUT", "20"))
 REQUEST_HEADERS = {
     "User-Agent": (

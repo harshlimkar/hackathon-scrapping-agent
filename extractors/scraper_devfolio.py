@@ -11,6 +11,7 @@ from bs4 import BeautifulSoup
 
 from config.settings import REQUEST_HEADERS, REQUEST_TIMEOUT, SELENIUM_HEADLESS, SELENIUM_PAGE_WAIT_SECS
 from utils.logger import get_logger
+from utils.location_filter import is_tamil_nadu_hackathon
 
 log = get_logger("scraper.devfolio")
 
@@ -32,7 +33,7 @@ class DevfolioScraper:
         return results
 
     def _try_api(self, max_items: int) -> List[Dict]:
-        params = {"limit": max_items, "offset": 0, "status": "open"}
+        params = {"limit": max(max_items * 4, max_items), "offset": 0, "status": "open"}
         try:
             response = self.session.get(API_URL, params=params, timeout=REQUEST_TIMEOUT)
             if response.status_code != 200:
@@ -41,7 +42,7 @@ class DevfolioScraper:
             data = response.json()
             hackathons = data.get("results", data.get("data", []))
             results = []
-            for hackathon in hackathons[:max_items]:
+            for hackathon in hackathons:
                 slug = hackathon.get("slug", "")
                 name = hackathon.get("name", hackathon.get("title", ""))
                 url = f"https://{slug}.devfolio.co" if slug else ""
@@ -58,14 +59,24 @@ class DevfolioScraper:
                         page_text += "\n" + detail.get("page_text", "")
                         desc = detail.get("description", "") or desc
 
-                results.append({
+                row = {
                     "name": name,
                     "url": url or LISTING_URL,
                     "platform": "devfolio",
                     "page_text": page_text[:8000],
                     "description": desc[:2000],
                     "links": [url] if url else [],
-                })
+                }
+
+                if is_tamil_nadu_hackathon(
+                    row.get("name", ""),
+                    row.get("description", ""),
+                    row.get("page_text", ""),
+                    row.get("url", ""),
+                ):
+                    results.append(row)
+                    if len(results) >= max_items:
+                        break
                 time.sleep(0.5)
             return results
         except Exception:
@@ -104,11 +115,18 @@ class DevfolioScraper:
                 time.sleep(1.5)
 
             soup = BeautifulSoup(driver.page_source, "html.parser")
-            links = self._extract_card_links_from_soup(soup, max_items)
+            links = self._extract_card_links_from_soup(soup, max_items * 4)
             for url in links:
                 detail = self._scrape_detail_page(url)
-                if detail:
+                if detail and is_tamil_nadu_hackathon(
+                    detail.get("name", ""),
+                    detail.get("description", ""),
+                    detail.get("page_text", ""),
+                    detail.get("url", ""),
+                ):
                     results.append(detail)
+                if len(results) >= max_items:
+                    break
                 time.sleep(1.0)
         except Exception as exc:
             log.error("Devfolio Selenium error: %s", exc, exc_info=True)

@@ -17,6 +17,7 @@ from config.settings import (
     SELENIUM_SCROLL_PAUSE,
 )
 from utils.logger import get_logger
+from utils.location_filter import is_tamil_nadu_hackathon
 
 log = get_logger("scraper.unstop")
 
@@ -86,12 +87,19 @@ class UnstopScraper:
             _scroll_to_bottom(driver)
 
             soup = BeautifulSoup(driver.page_source, "html.parser")
-            detail_links = self._extract_card_links(soup, max_items)
+            detail_links = self._extract_card_links(soup, max_items * 4)
 
             for url in detail_links:
                 data = self._scrape_detail(driver, url)
-                if data:
+                if data and is_tamil_nadu_hackathon(
+                    data.get("name", ""),
+                    data.get("description", ""),
+                    data.get("page_text", ""),
+                    data.get("url", ""),
+                ):
                     results.append(data)
+                if len(results) >= max_items:
+                    break
                 time.sleep(1.0)
         except ImportError:
             log.error("Selenium not installed or Chrome not found.")

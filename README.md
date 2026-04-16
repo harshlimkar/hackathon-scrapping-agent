@@ -28,7 +28,7 @@ hackathon_agent/
 │   └── batch_processor.py              ← parallel batch URL processor
 │
 ├── extractors/
-│   ├── scraper_knowafest.py             ← KnowaFest scraper (requests + BS4)
+│   ├── scraper_knowafest.py             ← KnowaFest scraper (RSS + CSE + BS4)
 │   ├── scraper_unstop.py                ← Unstop scraper   (Selenium)
 │   ├── scraper_devfolio.py              ← Devfolio scraper (API + Selenium)
 │   ├── web_scraper.py                   ← generic URL scraper
@@ -74,7 +74,7 @@ python --version
 Download from https://www.google.com/chrome/
 
 Chrome is required for scraping Unstop and Devfolio (JavaScript-heavy sites).
-KnowaFest works without Chrome.
+KnowaFest works without Chrome and uses RSS plus the KnowaFest search result page.
 
 ---
 
@@ -313,5 +313,6 @@ Platform URL (KnowaFest / Unstop / Devfolio)
        ExtractionResult
        → JSON / CSV
 ```
-#   h a c k a t h o n - s c r a p p i n g - a g e n t  
+#   h a c k a t h o n - s c r a p p i n g - a g e n t 
+ 
  

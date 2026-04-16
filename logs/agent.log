@@ -474,3 +474,346 @@
 2026-04-14 18:25:50,262 | INFO     | orchestrator |   ✓ Both email and phone found — terminating early.
 2026-04-14 18:25:50,265 | INFO     | orchestrator | Agent finished. confidence=0.75  source=direct
 2026-04-14 18:25:50,289 | WARNING  | platform_runner | CSV file was locked; saved to C:\Users\harsh\hackathon agent\output\hackathons_20260414_182550.csv
+2026-04-16 14:11:54,888 | INFO     | platform_runner | Scraping platform: KNOWAFEST (max=10)
+2026-04-16 14:11:58,979 | INFO     | scraper.knowafest | KnowaFest: using RSS source, 3 hackathon links
+2026-04-16 14:12:02,818 | INFO     | platform_runner | KNOWAFEST: scraped=3 filtered_tn=3 kept=3
+2026-04-16 14:12:02,823 | INFO     | platform_runner | [1/3] Extracting: https://www.knowafest.com/explore/events/2026/04/1602-energi
+2026-04-16 14:12:02,835 | INFO     | orchestrator | ============================================================
+2026-04-16 14:12:02,838 | INFO     | orchestrator | Agent starting for: https://www.knowafest.com/explore/events/2026/04/1602-energize-2026-rajalakshmi-institute-technology-hackathon-chennai
+2026-04-16 14:12:02,843 | INFO     | orchestrator | ============================================================
+2026-04-16 14:12:02,846 | INFO     | orchestrator | ── Cycle 1 / strategy: direct_extraction
+2026-04-16 14:12:02,851 | INFO     | strategy.direct | [Strategy 1] Direct Extraction — scanning page_text
+2026-04-16 14:12:19,036 | WARNING  | llm_client | LLM call failed, continuing with regex-only extraction: Could not reach Ollama. Ensure it is running and the model is pulled (base_url=http://localhost:11434, model=llama3).
+2026-04-16 14:12:19,043 | INFO     | orchestrator |   After cycle 1 → name=''  org=''  email=''  phone='+91 6383078169'
+2026-04-16 14:12:19,048 | INFO     | orchestrator | ── Cycle 2 / strategy: description_analysis
+2026-04-16 14:12:19,052 | INFO     | strategy.description | [Strategy 2] Description Analysis
+2026-04-16 14:12:35,252 | WARNING  | llm_client | LLM call failed, continuing with regex-only extraction: Could not reach Ollama. Ensure it is running and the model is pulled (base_url=http://localhost:11434, model=llama3).
+2026-04-16 14:12:35,257 | INFO     | orchestrator |   After cycle 2 → name=''  org=''  email=''  phone='+91 6383078169'
+2026-04-16 14:12:35,262 | INFO     | orchestrator | ── Cycle 3 / strategy: pattern_inference
+2026-04-16 14:12:35,266 | INFO     | strategy.pattern | [Strategy 3] Pattern Inference — implicit contact clues
+2026-04-16 14:12:51,461 | WARNING  | llm_client | LLM call failed, continuing with regex-only extraction: Could not reach Ollama. Ensure it is running and the model is pulled (base_url=http://localhost:11434, model=llama3).
+2026-04-16 14:12:51,466 | INFO     | orchestrator |   After cycle 3 → name=''  org=''  email=''  phone='+91 6383078169'
+2026-04-16 14:12:51,471 | INFO     | orchestrator | ── Cycle 4 / strategy: poster_ocr
+2026-04-16 14:12:51,475 | INFO     | strategy.ocr | [Strategy 4] Poster OCR
+2026-04-16 14:12:51,479 | INFO     | orchestrator |   After cycle 4 → name=''  org=''  email=''  phone='+91 6383078169'
+2026-04-16 14:12:51,484 | WARNING  | orchestrator | MAX_STRATEGY_CYCLES (4) reached — terminating.
+2026-04-16 14:12:51,488 | INFO     | orchestrator | ────────────────────────────────────────────────────────────
+2026-04-16 14:12:51,492 | INFO     | orchestrator | Agent finished. confidence=0.75  source=direct
+2026-04-16 14:12:51,496 | INFO     | orchestrator | Result: {'name': '', 'organizer': '', 'email': '', 'phone': '+91 6383078169', 'source': 'direct', 'confidence': 0.75, 'strategies_tried': ['direct_extraction', 'description_analysis', 'pattern_inference', 'poster_ocr'], 'cycle_count': 4}
+2026-04-16 14:12:51,504 | INFO     | orchestrator | ============================================================
+2026-04-16 14:12:51,508 | INFO     | platform_runner | [2/3] Extracting: https://www.knowafest.com/explore/events/2026/03/2903-codeca
+2026-04-16 14:12:51,512 | INFO     | orchestrator | ============================================================
+2026-04-16 14:12:51,516 | INFO     | orchestrator | Agent starting for: https://www.knowafest.com/explore/events/2026/03/2903-codecarnival-2k26-simats-engineering-hackathon-chennai
+2026-04-16 14:12:51,520 | INFO     | orchestrator | ============================================================
+2026-04-16 14:12:51,523 | INFO     | orchestrator | ── Cycle 1 / strategy: direct_extraction
+2026-04-16 14:12:51,527 | INFO     | strategy.direct | [Strategy 1] Direct Extraction — scanning page_text
+2026-04-16 14:13:28,409 | INFO     | orchestrator |   After cycle 1 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 14:13:28,414 | INFO     | orchestrator | ── Cycle 2 / strategy: description_analysis
+2026-04-16 14:13:28,417 | INFO     | strategy.description | [Strategy 2] Description Analysis
+2026-04-16 14:13:44,941 | INFO     | orchestrator |   After cycle 2 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 14:13:44,945 | INFO     | orchestrator | ── Cycle 3 / strategy: pattern_inference
+2026-04-16 14:13:44,949 | INFO     | strategy.pattern | [Strategy 3] Pattern Inference — implicit contact clues
+2026-04-16 14:13:55,282 | INFO     | orchestrator |   After cycle 3 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 14:13:55,287 | INFO     | orchestrator | ── Cycle 4 / strategy: poster_ocr
+2026-04-16 14:13:55,290 | INFO     | strategy.ocr | [Strategy 4] Poster OCR
+2026-04-16 14:13:55,293 | INFO     | orchestrator |   After cycle 4 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 14:13:55,297 | WARNING  | orchestrator | MAX_STRATEGY_CYCLES (4) reached — terminating.
+2026-04-16 14:13:55,301 | INFO     | orchestrator | ────────────────────────────────────────────────────────────
+2026-04-16 14:13:55,304 | INFO     | orchestrator | Agent finished. confidence=0.75  source=direct
+2026-04-16 14:13:55,308 | INFO     | orchestrator | Result: {'name': 'CodeCarnival 2k26', 'organizer': 'SIMATS Engineering', 'email': '', 'phone': '7904775513', 'source': 'direct', 'confidence': 0.75, 'strategies_tried': ['direct_extraction', 'description_analysis', 'pattern_inference', 'poster_ocr'], 'cycle_count': 4}
+2026-04-16 14:13:55,313 | INFO     | orchestrator | ============================================================
+2026-04-16 14:13:55,317 | INFO     | platform_runner | [3/3] Extracting: https://www.knowafest.com/explore/events/2026/03/1384-hackhu
+2026-04-16 14:13:55,321 | INFO     | orchestrator | ============================================================
+2026-04-16 14:13:55,324 | INFO     | orchestrator | Agent starting for: https://www.knowafest.com/explore/events/2026/03/1384-hackhustle-2-0-saveetha-engineering-college-hackathon-chennai
+2026-04-16 14:13:55,328 | INFO     | orchestrator | ============================================================
+2026-04-16 14:13:55,332 | INFO     | orchestrator | ── Cycle 1 / strategy: direct_extraction
+2026-04-16 14:13:55,335 | INFO     | strategy.direct | [Strategy 1] Direct Extraction — scanning page_text
+2026-04-16 14:14:08,162 | INFO     | orchestrator |   After cycle 1 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 14:14:08,166 | INFO     | orchestrator | ── Cycle 2 / strategy: description_analysis
+2026-04-16 14:14:08,170 | INFO     | strategy.description | [Strategy 2] Description Analysis
+2026-04-16 14:14:17,921 | INFO     | orchestrator |   After cycle 2 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 14:14:17,925 | INFO     | orchestrator | ── Cycle 3 / strategy: pattern_inference
+2026-04-16 14:14:17,929 | INFO     | strategy.pattern | [Strategy 3] Pattern Inference — implicit contact clues
+2026-04-16 14:14:28,364 | INFO     | orchestrator |   After cycle 3 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 14:14:28,368 | INFO     | orchestrator | ── Cycle 4 / strategy: poster_ocr
+2026-04-16 14:14:28,372 | INFO     | strategy.ocr | [Strategy 4] Poster OCR
+2026-04-16 14:14:28,375 | INFO     | orchestrator |   After cycle 4 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 14:14:28,380 | WARNING  | orchestrator | MAX_STRATEGY_CYCLES (4) reached — terminating.
+2026-04-16 14:14:28,384 | INFO     | orchestrator | ────────────────────────────────────────────────────────────
+2026-04-16 14:14:28,388 | INFO     | orchestrator | Agent finished. confidence=0.75  source=direct
+2026-04-16 14:14:28,391 | INFO     | orchestrator | Result: {'name': 'HACKHUSTLE 2.0', 'organizer': 'Saveetha Engineering College', 'email': '', 'phone': '+91 9959277466', 'source': 'direct', 'confidence': 0.75, 'strategies_tried': ['direct_extraction', 'description_analysis', 'pattern_inference', 'poster_ocr'], 'cycle_count': 4}
+2026-04-16 14:14:28,397 | INFO     | orchestrator | ============================================================
+2026-04-16 14:18:49,768 | INFO     | platform_runner | Scraping platform: KNOWAFEST (max=10)
+2026-04-16 14:18:54,122 | INFO     | scraper.knowafest | KnowaFest: using RSS source, 3 hackathon links
+2026-04-16 14:18:58,229 | INFO     | platform_runner | KNOWAFEST: scraped=3 filtered_tn=3 kept=3
+2026-04-16 14:18:58,234 | INFO     | platform_runner | [1/3] Extracting: https://www.knowafest.com/explore/events/2026/04/1602-energi
+2026-04-16 14:18:58,238 | INFO     | orchestrator | ============================================================
+2026-04-16 14:18:58,242 | INFO     | orchestrator | Agent starting for: https://www.knowafest.com/explore/events/2026/04/1602-energize-2026-rajalakshmi-institute-technology-hackathon-chennai
+2026-04-16 14:18:58,247 | INFO     | orchestrator | ============================================================
+2026-04-16 14:18:58,251 | INFO     | orchestrator | ── Cycle 1 / strategy: direct_extraction
+2026-04-16 14:18:58,255 | INFO     | strategy.direct | [Strategy 1] Direct Extraction — scanning page_text
+2026-04-16 14:19:09,928 | INFO     | orchestrator |   After cycle 1 → name='Energize 2026'  org='Rajalakshmi Institute of Technology'  email=''  phone='+91 6383078169'
+2026-04-16 14:19:09,934 | INFO     | orchestrator | ── Cycle 2 / strategy: description_analysis
+2026-04-16 14:19:09,937 | INFO     | strategy.description | [Strategy 2] Description Analysis
+2026-04-16 14:19:21,832 | INFO     | orchestrator |   After cycle 2 → name='Energize 2026'  org='Rajalakshmi Institute of Technology'  email=''  phone='+91 6383078169'
+2026-04-16 14:19:21,836 | INFO     | orchestrator | ── Cycle 3 / strategy: pattern_inference
+2026-04-16 14:19:21,840 | INFO     | strategy.pattern | [Strategy 3] Pattern Inference — implicit contact clues
+2026-04-16 14:19:34,428 | INFO     | orchestrator |   After cycle 3 → name='Energize 2026'  org='Rajalakshmi Institute of Technology'  email=''  phone='+91 6383078169'
+2026-04-16 14:19:34,433 | INFO     | orchestrator | ── Cycle 4 / strategy: poster_ocr
+2026-04-16 14:19:34,437 | INFO     | strategy.ocr | [Strategy 4] Poster OCR
+2026-04-16 14:19:34,441 | INFO     | orchestrator |   After cycle 4 → name='Energize 2026'  org='Rajalakshmi Institute of Technology'  email=''  phone='+91 6383078169'
+2026-04-16 14:19:34,445 | WARNING  | orchestrator | MAX_STRATEGY_CYCLES (4) reached — terminating.
+2026-04-16 14:19:34,450 | INFO     | orchestrator | ────────────────────────────────────────────────────────────
+2026-04-16 14:19:34,454 | INFO     | orchestrator | Agent finished. confidence=0.75  source=direct
+2026-04-16 14:19:34,458 | INFO     | orchestrator | Result: {'name': 'Energize 2026', 'organizer': 'Rajalakshmi Institute of Technology', 'email': '', 'phone': '+91 6383078169', 'source': 'direct', 'confidence': 0.75, 'strategies_tried': ['direct_extraction', 'description_analysis', 'pattern_inference', 'poster_ocr'], 'cycle_count': 4}
+2026-04-16 14:19:34,464 | INFO     | orchestrator | ============================================================
+2026-04-16 14:19:34,469 | INFO     | platform_runner | [2/3] Extracting: https://www.knowafest.com/explore/events/2026/03/2903-codeca
+2026-04-16 14:19:34,473 | INFO     | orchestrator | ============================================================
+2026-04-16 14:19:34,476 | INFO     | orchestrator | Agent starting for: https://www.knowafest.com/explore/events/2026/03/2903-codecarnival-2k26-simats-engineering-hackathon-chennai
+2026-04-16 14:19:34,481 | INFO     | orchestrator | ============================================================
+2026-04-16 14:19:34,484 | INFO     | orchestrator | ── Cycle 1 / strategy: direct_extraction
+2026-04-16 14:19:34,488 | INFO     | strategy.direct | [Strategy 1] Direct Extraction — scanning page_text
+2026-04-16 14:19:44,181 | INFO     | orchestrator |   After cycle 1 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 14:19:44,185 | INFO     | orchestrator | ── Cycle 2 / strategy: description_analysis
+2026-04-16 14:19:44,189 | INFO     | strategy.description | [Strategy 2] Description Analysis
+2026-04-16 14:19:59,262 | INFO     | orchestrator |   After cycle 2 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 14:19:59,266 | INFO     | orchestrator | ── Cycle 3 / strategy: pattern_inference
+2026-04-16 14:19:59,270 | INFO     | strategy.pattern | [Strategy 3] Pattern Inference — implicit contact clues
+2026-04-16 14:20:09,835 | INFO     | orchestrator |   After cycle 3 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 14:20:09,840 | INFO     | orchestrator | ── Cycle 4 / strategy: poster_ocr
+2026-04-16 14:20:09,843 | INFO     | strategy.ocr | [Strategy 4] Poster OCR
+2026-04-16 14:20:09,847 | INFO     | orchestrator |   After cycle 4 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 14:20:09,851 | WARNING  | orchestrator | MAX_STRATEGY_CYCLES (4) reached — terminating.
+2026-04-16 14:20:09,855 | INFO     | orchestrator | ────────────────────────────────────────────────────────────
+2026-04-16 14:20:09,859 | INFO     | orchestrator | Agent finished. confidence=0.75  source=direct
+2026-04-16 14:20:09,862 | INFO     | orchestrator | Result: {'name': 'CodeCarnival 2k26', 'organizer': 'SIMATS Engineering', 'email': '', 'phone': '7904775513', 'source': 'direct', 'confidence': 0.75, 'strategies_tried': ['direct_extraction', 'description_analysis', 'pattern_inference', 'poster_ocr'], 'cycle_count': 4}
+2026-04-16 14:20:09,868 | INFO     | orchestrator | ============================================================
+2026-04-16 14:20:09,872 | INFO     | platform_runner | [3/3] Extracting: https://www.knowafest.com/explore/events/2026/03/1384-hackhu
+2026-04-16 14:20:09,876 | INFO     | orchestrator | ============================================================
+2026-04-16 14:20:09,880 | INFO     | orchestrator | Agent starting for: https://www.knowafest.com/explore/events/2026/03/1384-hackhustle-2-0-saveetha-engineering-college-hackathon-chennai
+2026-04-16 14:20:09,885 | INFO     | orchestrator | ============================================================
+2026-04-16 14:20:09,888 | INFO     | orchestrator | ── Cycle 1 / strategy: direct_extraction
+2026-04-16 14:20:09,892 | INFO     | strategy.direct | [Strategy 1] Direct Extraction — scanning page_text
+2026-04-16 14:20:22,368 | INFO     | orchestrator |   After cycle 1 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 14:20:22,376 | INFO     | orchestrator | ── Cycle 2 / strategy: description_analysis
+2026-04-16 14:20:22,380 | INFO     | strategy.description | [Strategy 2] Description Analysis
+2026-04-16 14:20:32,075 | INFO     | orchestrator |   After cycle 2 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 14:20:32,080 | INFO     | orchestrator | ── Cycle 3 / strategy: pattern_inference
+2026-04-16 14:20:32,083 | INFO     | strategy.pattern | [Strategy 3] Pattern Inference — implicit contact clues
+2026-04-16 14:20:42,542 | INFO     | orchestrator |   After cycle 3 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 14:20:42,547 | INFO     | orchestrator | ── Cycle 4 / strategy: poster_ocr
+2026-04-16 14:20:42,550 | INFO     | strategy.ocr | [Strategy 4] Poster OCR
+2026-04-16 14:20:42,554 | INFO     | orchestrator |   After cycle 4 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 14:20:42,558 | WARNING  | orchestrator | MAX_STRATEGY_CYCLES (4) reached — terminating.
+2026-04-16 14:20:42,562 | INFO     | orchestrator | ────────────────────────────────────────────────────────────
+2026-04-16 14:20:42,565 | INFO     | orchestrator | Agent finished. confidence=0.75  source=direct
+2026-04-16 14:20:42,569 | INFO     | orchestrator | Result: {'name': 'HACKHUSTLE 2.0', 'organizer': 'Saveetha Engineering College', 'email': '', 'phone': '+91 9959277466', 'source': 'direct', 'confidence': 0.75, 'strategies_tried': ['direct_extraction', 'description_analysis', 'pattern_inference', 'poster_ocr'], 'cycle_count': 4}
+2026-04-16 14:20:42,574 | INFO     | orchestrator | ============================================================
+2026-04-16 14:32:28,174 | INFO     | platform_runner | Scraping platform: KNOWAFEST (max=10)
+2026-04-16 14:32:35,281 | INFO     | scraper.knowafest | KnowaFest: RSS source yielded 3 links
+2026-04-16 14:32:39,237 | INFO     | platform_runner | KNOWAFEST: scraped=3 filtered_tn=3 kept=3
+2026-04-16 14:32:39,242 | INFO     | platform_runner | [1/3] Extracting: https://www.knowafest.com/explore/events/2026/04/1602-energi
+2026-04-16 14:32:39,250 | INFO     | orchestrator | ============================================================
+2026-04-16 14:32:39,254 | INFO     | orchestrator | Agent starting for: https://www.knowafest.com/explore/events/2026/04/1602-energize-2026-rajalakshmi-institute-technology-hackathon-chennai
+2026-04-16 14:32:39,259 | INFO     | orchestrator | ============================================================
+2026-04-16 14:32:39,262 | INFO     | orchestrator | ── Cycle 1 / strategy: direct_extraction
+2026-04-16 14:32:39,268 | INFO     | strategy.direct | [Strategy 1] Direct Extraction — scanning page_text
+2026-04-16 14:33:05,499 | INFO     | orchestrator |   After cycle 1 → name='Energize 2026'  org='Rajalakshmi Institute of Technology'  email=''  phone='+91 6383078169'
+2026-04-16 14:33:05,504 | INFO     | orchestrator | ── Cycle 2 / strategy: description_analysis
+2026-04-16 14:33:05,508 | INFO     | strategy.description | [Strategy 2] Description Analysis
+2026-04-16 14:33:16,823 | INFO     | orchestrator |   After cycle 2 → name='Energize 2026'  org='Rajalakshmi Institute of Technology'  email=''  phone='+91 6383078169'
+2026-04-16 14:33:16,828 | INFO     | orchestrator | ── Cycle 3 / strategy: pattern_inference
+2026-04-16 14:33:16,832 | INFO     | strategy.pattern | [Strategy 3] Pattern Inference — implicit contact clues
+2026-04-16 14:33:29,405 | INFO     | orchestrator |   After cycle 3 → name='Energize 2026'  org='Rajalakshmi Institute of Technology'  email=''  phone='+91 6383078169'
+2026-04-16 14:33:29,410 | INFO     | orchestrator | ── Cycle 4 / strategy: poster_ocr
+2026-04-16 14:33:29,414 | INFO     | strategy.ocr | [Strategy 4] Poster OCR
+2026-04-16 14:33:29,418 | INFO     | orchestrator |   After cycle 4 → name='Energize 2026'  org='Rajalakshmi Institute of Technology'  email=''  phone='+91 6383078169'
+2026-04-16 14:33:29,423 | WARNING  | orchestrator | MAX_STRATEGY_CYCLES (4) reached — terminating.
+2026-04-16 14:33:29,427 | INFO     | orchestrator | ────────────────────────────────────────────────────────────
+2026-04-16 14:33:29,433 | INFO     | orchestrator | Agent finished. confidence=0.75  source=direct
+2026-04-16 14:33:29,437 | INFO     | orchestrator | Result: {'name': 'Energize 2026', 'organizer': 'Rajalakshmi Institute of Technology', 'email': '', 'phone': '+91 6383078169', 'source': 'direct', 'confidence': 0.75, 'strategies_tried': ['direct_extraction', 'description_analysis', 'pattern_inference', 'poster_ocr'], 'cycle_count': 4}
+2026-04-16 14:33:29,443 | INFO     | orchestrator | ============================================================
+2026-04-16 14:33:29,447 | INFO     | platform_runner | [2/3] Extracting: https://www.knowafest.com/explore/events/2026/03/2903-codeca
+2026-04-16 14:33:29,451 | INFO     | orchestrator | ============================================================
+2026-04-16 14:33:29,455 | INFO     | orchestrator | Agent starting for: https://www.knowafest.com/explore/events/2026/03/2903-codecarnival-2k26-simats-engineering-hackathon-chennai
+2026-04-16 14:33:29,459 | INFO     | orchestrator | ============================================================
+2026-04-16 14:33:29,462 | INFO     | orchestrator | ── Cycle 1 / strategy: direct_extraction
+2026-04-16 14:33:29,466 | INFO     | strategy.direct | [Strategy 1] Direct Extraction — scanning page_text
+2026-04-16 14:33:39,702 | INFO     | orchestrator |   After cycle 1 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 14:33:39,708 | INFO     | orchestrator | ── Cycle 2 / strategy: description_analysis
+2026-04-16 14:33:39,711 | INFO     | strategy.description | [Strategy 2] Description Analysis
+2026-04-16 14:33:55,593 | INFO     | orchestrator |   After cycle 2 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 14:33:55,598 | INFO     | orchestrator | ── Cycle 3 / strategy: pattern_inference
+2026-04-16 14:33:55,602 | INFO     | strategy.pattern | [Strategy 3] Pattern Inference — implicit contact clues
+2026-04-16 14:34:06,476 | INFO     | orchestrator |   After cycle 3 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 14:34:06,481 | INFO     | orchestrator | ── Cycle 4 / strategy: poster_ocr
+2026-04-16 14:34:06,484 | INFO     | strategy.ocr | [Strategy 4] Poster OCR
+2026-04-16 14:34:06,488 | INFO     | orchestrator |   After cycle 4 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 14:34:06,493 | WARNING  | orchestrator | MAX_STRATEGY_CYCLES (4) reached — terminating.
+2026-04-16 14:34:06,497 | INFO     | orchestrator | ────────────────────────────────────────────────────────────
+2026-04-16 14:34:06,500 | INFO     | orchestrator | Agent finished. confidence=0.75  source=direct
+2026-04-16 14:34:06,505 | INFO     | orchestrator | Result: {'name': 'CodeCarnival 2k26', 'organizer': 'SIMATS Engineering', 'email': '', 'phone': '7904775513', 'source': 'direct', 'confidence': 0.75, 'strategies_tried': ['direct_extraction', 'description_analysis', 'pattern_inference', 'poster_ocr'], 'cycle_count': 4}
+2026-04-16 14:34:06,514 | INFO     | orchestrator | ============================================================
+2026-04-16 14:34:06,517 | INFO     | platform_runner | [3/3] Extracting: https://www.knowafest.com/explore/events/2026/03/1384-hackhu
+2026-04-16 14:34:06,522 | INFO     | orchestrator | ============================================================
+2026-04-16 14:34:06,525 | INFO     | orchestrator | Agent starting for: https://www.knowafest.com/explore/events/2026/03/1384-hackhustle-2-0-saveetha-engineering-college-hackathon-chennai
+2026-04-16 14:34:06,529 | INFO     | orchestrator | ============================================================
+2026-04-16 14:34:06,533 | INFO     | orchestrator | ── Cycle 1 / strategy: direct_extraction
+2026-04-16 14:34:06,537 | INFO     | strategy.direct | [Strategy 1] Direct Extraction — scanning page_text
+2026-04-16 14:34:20,021 | INFO     | orchestrator |   After cycle 1 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 14:34:20,026 | INFO     | orchestrator | ── Cycle 2 / strategy: description_analysis
+2026-04-16 14:34:20,030 | INFO     | strategy.description | [Strategy 2] Description Analysis
+2026-04-16 14:34:30,227 | INFO     | orchestrator |   After cycle 2 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 14:34:30,237 | INFO     | orchestrator | ── Cycle 3 / strategy: pattern_inference
+2026-04-16 14:34:30,242 | INFO     | strategy.pattern | [Strategy 3] Pattern Inference — implicit contact clues
+2026-04-16 14:34:41,279 | INFO     | orchestrator |   After cycle 3 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 14:34:41,288 | INFO     | orchestrator | ── Cycle 4 / strategy: poster_ocr
+2026-04-16 14:34:41,293 | INFO     | strategy.ocr | [Strategy 4] Poster OCR
+2026-04-16 14:34:41,297 | INFO     | orchestrator |   After cycle 4 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 14:34:41,306 | WARNING  | orchestrator | MAX_STRATEGY_CYCLES (4) reached — terminating.
+2026-04-16 14:34:41,312 | INFO     | orchestrator | ────────────────────────────────────────────────────────────
+2026-04-16 14:34:41,318 | INFO     | orchestrator | Agent finished. confidence=0.75  source=direct
+2026-04-16 14:34:41,324 | INFO     | orchestrator | Result: {'name': 'HACKHUSTLE 2.0', 'organizer': 'Saveetha Engineering College', 'email': '', 'phone': '+91 9959277466', 'source': 'direct', 'confidence': 0.75, 'strategies_tried': ['direct_extraction', 'description_analysis', 'pattern_inference', 'poster_ocr'], 'cycle_count': 4}
+2026-04-16 14:34:41,343 | INFO     | orchestrator | ============================================================
+2026-04-16 14:37:57,783 | INFO     | platform_runner | Scraping platform: KNOWAFEST (max=10)
+2026-04-16 14:38:06,445 | INFO     | scraper.knowafest | KnowaFest: RSS source yielded 3 links
+2026-04-16 14:38:10,114 | INFO     | platform_runner | KNOWAFEST: scraped=3 filtered_tn=3 kept=3
+2026-04-16 14:38:10,116 | INFO     | platform_runner | [1/3] Extracting: https://www.knowafest.com/explore/events/2026/04/1602-energi
+2026-04-16 14:38:10,118 | INFO     | orchestrator | ============================================================
+2026-04-16 14:38:10,120 | INFO     | orchestrator | Agent starting for: https://www.knowafest.com/explore/events/2026/04/1602-energize-2026-rajalakshmi-institute-technology-hackathon-chennai
+2026-04-16 14:38:10,122 | INFO     | orchestrator | ============================================================
+2026-04-16 14:38:10,124 | INFO     | orchestrator | ── Cycle 1 / strategy: direct_extraction
+2026-04-16 14:38:10,126 | INFO     | strategy.direct | [Strategy 1] Direct Extraction — scanning page_text
+2026-04-16 14:38:20,190 | INFO     | orchestrator |   After cycle 1 → name='Energize 2026'  org='Rajalakshmi Institute of Technology'  email=''  phone='+91 6383078169'
+2026-04-16 14:38:20,193 | INFO     | orchestrator | ── Cycle 2 / strategy: description_analysis
+2026-04-16 14:38:20,194 | INFO     | strategy.description | [Strategy 2] Description Analysis
+2026-04-16 14:38:30,139 | INFO     | orchestrator |   After cycle 2 → name='Energize 2026'  org='Rajalakshmi Institute of Technology'  email=''  phone='+91 6383078169'
+2026-04-16 14:38:30,141 | INFO     | orchestrator | ── Cycle 3 / strategy: pattern_inference
+2026-04-16 14:38:30,143 | INFO     | strategy.pattern | [Strategy 3] Pattern Inference — implicit contact clues
+2026-04-16 14:38:41,951 | INFO     | orchestrator |   After cycle 3 → name='Energize 2026'  org='Rajalakshmi Institute of Technology'  email=''  phone='+91 6383078169'
+2026-04-16 14:38:41,955 | INFO     | orchestrator | ── Cycle 4 / strategy: poster_ocr
+2026-04-16 14:38:41,957 | INFO     | strategy.ocr | [Strategy 4] Poster OCR
+2026-04-16 14:38:41,961 | INFO     | orchestrator |   After cycle 4 → name='Energize 2026'  org='Rajalakshmi Institute of Technology'  email=''  phone='+91 6383078169'
+2026-04-16 14:38:41,964 | WARNING  | orchestrator | MAX_STRATEGY_CYCLES (4) reached — terminating.
+2026-04-16 14:38:41,967 | INFO     | orchestrator | ────────────────────────────────────────────────────────────
+2026-04-16 14:38:41,970 | INFO     | orchestrator | Agent finished. confidence=0.75  source=direct
+2026-04-16 14:38:41,973 | INFO     | orchestrator | Result: {'name': 'Energize 2026', 'organizer': 'Rajalakshmi Institute of Technology', 'email': '', 'phone': '+91 6383078169', 'source': 'direct', 'confidence': 0.75, 'strategies_tried': ['direct_extraction', 'description_analysis', 'pattern_inference', 'poster_ocr'], 'cycle_count': 4}
+2026-04-16 14:38:41,978 | INFO     | orchestrator | ============================================================
+2026-04-16 14:38:41,981 | INFO     | platform_runner | [2/3] Extracting: https://www.knowafest.com/explore/events/2026/03/2903-codeca
+2026-04-16 14:38:41,984 | INFO     | orchestrator | ============================================================
+2026-04-16 14:38:41,986 | INFO     | orchestrator | Agent starting for: https://www.knowafest.com/explore/events/2026/03/2903-codecarnival-2k26-simats-engineering-hackathon-chennai
+2026-04-16 14:38:41,990 | INFO     | orchestrator | ============================================================
+2026-04-16 14:38:41,992 | INFO     | orchestrator | ── Cycle 1 / strategy: direct_extraction
+2026-04-16 14:38:41,994 | INFO     | strategy.direct | [Strategy 1] Direct Extraction — scanning page_text
+2026-04-16 14:38:51,122 | INFO     | orchestrator |   After cycle 1 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 14:38:51,126 | INFO     | orchestrator | ── Cycle 2 / strategy: description_analysis
+2026-04-16 14:38:51,128 | INFO     | strategy.description | [Strategy 2] Description Analysis
+2026-04-16 14:39:05,891 | INFO     | orchestrator |   After cycle 2 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 14:39:05,895 | INFO     | orchestrator | ── Cycle 3 / strategy: pattern_inference
+2026-04-16 14:39:05,897 | INFO     | strategy.pattern | [Strategy 3] Pattern Inference — implicit contact clues
+2026-04-16 14:39:14,947 | INFO     | orchestrator |   After cycle 3 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 14:39:14,949 | INFO     | orchestrator | ── Cycle 4 / strategy: poster_ocr
+2026-04-16 14:39:14,950 | INFO     | strategy.ocr | [Strategy 4] Poster OCR
+2026-04-16 14:39:14,952 | INFO     | orchestrator |   After cycle 4 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 14:39:14,955 | WARNING  | orchestrator | MAX_STRATEGY_CYCLES (4) reached — terminating.
+2026-04-16 14:39:14,956 | INFO     | orchestrator | ────────────────────────────────────────────────────────────
+2026-04-16 14:39:14,958 | INFO     | orchestrator | Agent finished. confidence=0.75  source=direct
+2026-04-16 14:39:14,960 | INFO     | orchestrator | Result: {'name': 'CodeCarnival 2k26', 'organizer': 'SIMATS Engineering', 'email': '', 'phone': '7904775513', 'source': 'direct', 'confidence': 0.75, 'strategies_tried': ['direct_extraction', 'description_analysis', 'pattern_inference', 'poster_ocr'], 'cycle_count': 4}
+2026-04-16 14:39:14,965 | INFO     | orchestrator | ============================================================
+2026-04-16 14:39:14,967 | INFO     | platform_runner | [3/3] Extracting: https://www.knowafest.com/explore/events/2026/03/1384-hackhu
+2026-04-16 14:39:14,969 | INFO     | orchestrator | ============================================================
+2026-04-16 14:39:14,971 | INFO     | orchestrator | Agent starting for: https://www.knowafest.com/explore/events/2026/03/1384-hackhustle-2-0-saveetha-engineering-college-hackathon-chennai
+2026-04-16 14:39:14,973 | INFO     | orchestrator | ============================================================
+2026-04-16 14:39:14,974 | INFO     | orchestrator | ── Cycle 1 / strategy: direct_extraction
+2026-04-16 14:39:14,976 | INFO     | strategy.direct | [Strategy 1] Direct Extraction — scanning page_text
+2026-04-16 14:39:25,815 | INFO     | orchestrator |   After cycle 1 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 14:39:25,817 | INFO     | orchestrator | ── Cycle 2 / strategy: description_analysis
+2026-04-16 14:39:25,819 | INFO     | strategy.description | [Strategy 2] Description Analysis
+2026-04-16 14:39:34,472 | INFO     | orchestrator |   After cycle 2 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 14:39:34,475 | INFO     | orchestrator | ── Cycle 3 / strategy: pattern_inference
+2026-04-16 14:39:34,478 | INFO     | strategy.pattern | [Strategy 3] Pattern Inference — implicit contact clues
+2026-04-16 14:39:45,246 | INFO     | orchestrator |   After cycle 3 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 14:39:45,251 | INFO     | orchestrator | ── Cycle 4 / strategy: poster_ocr
+2026-04-16 14:39:45,254 | INFO     | strategy.ocr | [Strategy 4] Poster OCR
+2026-04-16 14:39:45,258 | INFO     | orchestrator |   After cycle 4 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 14:39:45,263 | WARNING  | orchestrator | MAX_STRATEGY_CYCLES (4) reached — terminating.
+2026-04-16 14:39:45,267 | INFO     | orchestrator | ────────────────────────────────────────────────────────────
+2026-04-16 14:39:45,270 | INFO     | orchestrator | Agent finished. confidence=0.75  source=direct
+2026-04-16 14:39:45,274 | INFO     | orchestrator | Result: {'name': 'HACKHUSTLE 2.0', 'organizer': 'Saveetha Engineering College', 'email': '', 'phone': '+91 9959277466', 'source': 'direct', 'confidence': 0.75, 'strategies_tried': ['direct_extraction', 'description_analysis', 'pattern_inference', 'poster_ocr'], 'cycle_count': 4}
+2026-04-16 14:39:45,279 | INFO     | orchestrator | ============================================================
+2026-04-16 14:42:59,860 | INFO     | platform_runner | Scraping platform: KNOWAFEST (max=10)
+2026-04-16 14:43:12,116 | INFO     | scraper.knowafest | KnowaFest: RSS source yielded 3 links
+2026-04-16 14:43:15,483 | INFO     | platform_runner | KNOWAFEST: scraped=3 filtered_tn=3 kept=3
+2026-04-16 14:43:15,486 | INFO     | platform_runner | [1/3] Extracting: https://www.knowafest.com/explore/events/2026/04/1602-energi
+2026-04-16 14:43:15,488 | INFO     | orchestrator | ============================================================
+2026-04-16 14:43:15,489 | INFO     | orchestrator | Agent starting for: https://www.knowafest.com/explore/events/2026/04/1602-energize-2026-rajalakshmi-institute-technology-hackathon-chennai
+2026-04-16 14:43:15,491 | INFO     | orchestrator | ============================================================
+2026-04-16 14:43:15,493 | INFO     | orchestrator | ── Cycle 1 / strategy: direct_extraction
+2026-04-16 14:43:15,494 | INFO     | strategy.direct | [Strategy 1] Direct Extraction — scanning page_text
+2026-04-16 14:43:24,604 | INFO     | orchestrator |   After cycle 1 → name='Energize 2026'  org='Rajalakshmi Institute of Technology'  email=''  phone='+91 6383078169'
+2026-04-16 14:43:24,607 | INFO     | orchestrator | ── Cycle 2 / strategy: description_analysis
+2026-04-16 14:43:24,609 | INFO     | strategy.description | [Strategy 2] Description Analysis
+2026-04-16 14:43:34,431 | INFO     | orchestrator |   After cycle 2 → name='Energize 2026'  org='Rajalakshmi Institute of Technology'  email=''  phone='+91 6383078169'
+2026-04-16 14:43:34,433 | INFO     | orchestrator | ── Cycle 3 / strategy: pattern_inference
+2026-04-16 14:43:34,435 | INFO     | strategy.pattern | [Strategy 3] Pattern Inference — implicit contact clues
+2026-04-16 14:43:46,102 | INFO     | orchestrator |   After cycle 3 → name='Energize 2026'  org='Rajalakshmi Institute of Technology'  email=''  phone='+91 6383078169'
+2026-04-16 14:43:46,105 | INFO     | orchestrator | ── Cycle 4 / strategy: poster_ocr
+2026-04-16 14:43:46,107 | INFO     | strategy.ocr | [Strategy 4] Poster OCR
+2026-04-16 14:43:46,109 | INFO     | orchestrator |   After cycle 4 → name='Energize 2026'  org='Rajalakshmi Institute of Technology'  email=''  phone='+91 6383078169'
+2026-04-16 14:43:46,112 | WARNING  | orchestrator | MAX_STRATEGY_CYCLES (4) reached — terminating.
+2026-04-16 14:43:46,114 | INFO     | orchestrator | ────────────────────────────────────────────────────────────
+2026-04-16 14:43:46,116 | INFO     | orchestrator | Agent finished. confidence=0.75  source=direct
+2026-04-16 14:43:46,117 | INFO     | orchestrator | Result: {'name': 'Energize 2026', 'organizer': 'Rajalakshmi Institute of Technology', 'email': '', 'phone': '+91 6383078169', 'source': 'direct', 'confidence': 0.75, 'strategies_tried': ['direct_extraction', 'description_analysis', 'pattern_inference', 'poster_ocr'], 'cycle_count': 4}
+2026-04-16 14:43:46,120 | INFO     | orchestrator | ============================================================
+2026-04-16 14:43:46,122 | INFO     | platform_runner | [2/3] Extracting: https://www.knowafest.com/explore/events/2026/03/2903-codeca
+2026-04-16 14:43:46,124 | INFO     | orchestrator | ============================================================
+2026-04-16 14:43:46,126 | INFO     | orchestrator | Agent starting for: https://www.knowafest.com/explore/events/2026/03/2903-codecarnival-2k26-simats-engineering-hackathon-chennai
+2026-04-16 14:43:46,128 | INFO     | orchestrator | ============================================================
+2026-04-16 14:43:46,130 | INFO     | orchestrator | ── Cycle 1 / strategy: direct_extraction
+2026-04-16 14:43:46,131 | INFO     | strategy.direct | [Strategy 1] Direct Extraction — scanning page_text
+2026-04-16 14:43:54,682 | INFO     | orchestrator |   After cycle 1 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 14:43:54,684 | INFO     | orchestrator | ── Cycle 2 / strategy: description_analysis
+2026-04-16 14:43:54,686 | INFO     | strategy.description | [Strategy 2] Description Analysis
+2026-04-16 14:44:08,368 | INFO     | orchestrator |   After cycle 2 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 14:44:08,371 | INFO     | orchestrator | ── Cycle 3 / strategy: pattern_inference
+2026-04-16 14:44:08,372 | INFO     | strategy.pattern | [Strategy 3] Pattern Inference — implicit contact clues
+2026-04-16 14:44:17,555 | INFO     | orchestrator |   After cycle 3 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 14:44:17,557 | INFO     | orchestrator | ── Cycle 4 / strategy: poster_ocr
+2026-04-16 14:44:17,559 | INFO     | strategy.ocr | [Strategy 4] Poster OCR
+2026-04-16 14:44:17,560 | INFO     | orchestrator |   After cycle 4 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 14:44:17,562 | WARNING  | orchestrator | MAX_STRATEGY_CYCLES (4) reached — terminating.
+2026-04-16 14:44:17,565 | INFO     | orchestrator | ────────────────────────────────────────────────────────────
+2026-04-16 14:44:17,566 | INFO     | orchestrator | Agent finished. confidence=0.75  source=direct
+2026-04-16 14:44:17,568 | INFO     | orchestrator | Result: {'name': 'CodeCarnival 2k26', 'organizer': 'SIMATS Engineering', 'email': '', 'phone': '7904775513', 'source': 'direct', 'confidence': 0.75, 'strategies_tried': ['direct_extraction', 'description_analysis', 'pattern_inference', 'poster_ocr'], 'cycle_count': 4}
+2026-04-16 14:44:17,572 | INFO     | orchestrator | ============================================================
+2026-04-16 14:44:17,574 | INFO     | platform_runner | [3/3] Extracting: https://www.knowafest.com/explore/events/2026/03/1384-hackhu
+2026-04-16 14:44:17,576 | INFO     | orchestrator | ============================================================
+2026-04-16 14:44:17,578 | INFO     | orchestrator | Agent starting for: https://www.knowafest.com/explore/events/2026/03/1384-hackhustle-2-0-saveetha-engineering-college-hackathon-chennai
+2026-04-16 14:44:17,579 | INFO     | orchestrator | ============================================================
+2026-04-16 14:44:17,581 | INFO     | orchestrator | ── Cycle 1 / strategy: direct_extraction
+2026-04-16 14:44:17,583 | INFO     | strategy.direct | [Strategy 1] Direct Extraction — scanning page_text
+2026-04-16 14:44:28,812 | INFO     | orchestrator |   After cycle 1 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 14:44:28,815 | INFO     | orchestrator | ── Cycle 2 / strategy: description_analysis
+2026-04-16 14:44:28,817 | INFO     | strategy.description | [Strategy 2] Description Analysis
+2026-04-16 14:44:37,668 | INFO     | orchestrator |   After cycle 2 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 14:44:37,671 | INFO     | orchestrator | ── Cycle 3 / strategy: pattern_inference
+2026-04-16 14:44:37,673 | INFO     | strategy.pattern | [Strategy 3] Pattern Inference — implicit contact clues
+2026-04-16 14:44:46,514 | INFO     | orchestrator |   After cycle 3 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 14:44:46,517 | INFO     | orchestrator | ── Cycle 4 / strategy: poster_ocr
+2026-04-16 14:44:46,519 | INFO     | strategy.ocr | [Strategy 4] Poster OCR
+2026-04-16 14:44:46,522 | INFO     | orchestrator |   After cycle 4 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 14:44:46,525 | WARNING  | orchestrator | MAX_STRATEGY_CYCLES (4) reached — terminating.
+2026-04-16 14:44:46,527 | INFO     | orchestrator | ────────────────────────────────────────────────────────────
+2026-04-16 14:44:46,529 | INFO     | orchestrator | Agent finished. confidence=0.75  source=direct
+2026-04-16 14:44:46,531 | INFO     | orchestrator | Result: {'name': 'HACKHUSTLE 2.0', 'organizer': 'Saveetha Engineering College', 'email': '', 'phone': '+91 9959277466', 'source': 'direct', 'confidence': 0.75, 'strategies_tried': ['direct_extraction', 'description_analysis', 'pattern_inference', 'poster_ocr'], 'cycle_count': 4}
+2026-04-16 14:44:46,534 | INFO     | orchestrator | ============================================================
+2026-04-16 14:55:42,913 | INFO     | platform_runner | Scraping platform: KNOWAFEST (max=100)
+2026-04-16 14:56:32,647 | INFO     | scraper.knowafest | KnowaFest: RSS source yielded 3 links
+2026-04-16 14:56:36,742 | INFO     | platform_runner | KNOWAFEST: scraped=3 filtered_tn=3 kept=3
+2026-04-16 14:56:36,745 | INFO     | platform_runner | Scraping platform: UNSTOP (max=100)
+2026-04-16 14:57:49,569 | INFO     | platform_runner | Scraping platform: UNSTOP (max=10)
+2026-04-16 14:57:49,883 | ERROR    | scraper.unstop | Selenium not installed or Chrome not found.
+2026-04-16 14:57:49,886 | INFO     | platform_runner | UNSTOP: scraped=0 filtered_tn=0 kept=0
+2026-04-16 14:57:49,888 | INFO     | platform_runner | Scraping platform: DEVFOLIO (max=10)
+2026-04-16 14:57:51,694 | INFO     | platform_runner | DEVFOLIO: scraped=0 filtered_tn=0 kept=0
+2026-04-16 14:57:51,696 | WARNING  | platform_runner | No hackathons scraped from any platform.

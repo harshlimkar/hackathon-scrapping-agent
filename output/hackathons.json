@@ -1,17 +1,20 @@
 [
   {
-    "name": "Code Culture 2k26",
-    "organizer": "KLN College of Engineering",
-    "email": "['9790406458', '76049 96450', '90251 10743', '80564 93789', '76678 55896']",
-    "phone": "9790406458",
+    "name": "Energize 2026",
+    "organizer": "Rajalakshmi Institute of Technology",
+    "email": "",
+    "phone": "+91 6383078169",
     "source": "direct",
-    "confidence": 0.9,
+    "confidence": 0.75,
     "strategies_tried": [
-      "direct_extraction"
+      "direct_extraction",
+      "description_analysis",
+      "pattern_inference",
+      "poster_ocr"
     ],
-    "cycle_count": 1,
+    "cycle_count": 4,
     "platform": "knowafest",
-    "url": "https://www.knowafest.com/explore/events/2026/04/1302-code-culture-2k26-kln-college-engineering-hackathon-sivagangai"
+    "url": "https://www.knowafest.com/explore/events/2026/04/1602-energize-2026-rajalakshmi-institute-technology-hackathon-chennai"
   },
   {
     "name": "CodeCarnival 2k26",
@@ -31,31 +34,19 @@
     "url": "https://www.knowafest.com/explore/events/2026/03/2903-codecarnival-2k26-simats-engineering-hackathon-chennai"
   },
   {
-    "name": "MAKE-A-THON 7.0",
-    "organizer": "Sri Venkateswara College of Engineering Sriperumbudur",
-    "email": "ecea@svce.ac.in",
-    "phone": "9841092274",
-    "source": "direct",
-    "confidence": 0.9,
-    "strategies_tried": [
-      "direct_extraction"
-    ],
-    "cycle_count": 1,
-    "platform": "knowafest",
-    "url": "https://www.knowafest.com/explore/events/2026/04/0406-make-a-thon-7-0-sri-venkateswara-college-engineering-sriperumbudur-hackathon"
-  },
-  {
     "name": "HACKHUSTLE 2.0",
     "organizer": "Saveetha Engineering College",
-    "email": "EmailJoin",
+    "email": "",
     "phone": "+91 9959277466",
     "source": "direct",
     "confidence": 0.75,
     "strategies_tried": [
       "direct_extraction",
-      "description_analysis"
+      "description_analysis",
+      "pattern_inference",
+      "poster_ocr"
     ],
-    "cycle_count": 2,
+    "cycle_count": 4,
     "platform": "knowafest",
     "url": "https://www.knowafest.com/explore/events/2026/03/1384-hackhustle-2-0-saveetha-engineering-college-hackathon-chennai"
   }
