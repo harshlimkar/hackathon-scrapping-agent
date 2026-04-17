@@ -817,3 +817,181 @@
 2026-04-16 14:57:49,888 | INFO     | platform_runner | Scraping platform: DEVFOLIO (max=10)
 2026-04-16 14:57:51,694 | INFO     | platform_runner | DEVFOLIO: scraped=0 filtered_tn=0 kept=0
 2026-04-16 14:57:51,696 | WARNING  | platform_runner | No hackathons scraped from any platform.
+2026-04-16 15:03:13,063 | INFO     | platform_runner | UNSTOP: scraped=21 filtered_tn=2 kept=2
+2026-04-16 15:03:13,063 | INFO     | platform_runner | Scraping platform: DEVFOLIO (max=100)
+2026-04-16 15:04:57,763 | ERROR    | scraper.devfolio | Devfolio Selenium error: Message: timeout: Timed out receiving message from renderer: 55.638
+  (Session info: chrome=147.0.7727.56)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x5bc733+10b73]
+	chromedriver!GetHandleVerifier [0x5bc864+10ca4]
+	chromedriver!(No symbol) [0x392100]
+	chromedriver!(No symbol) [0x3824c3]
+	chromedriver!(No symbol) [0x3821f5]
+	chromedriver!(No symbol) [0x380308]
+	chromedriver!(No symbol) [0x380b56]
+	chromedriver!(No symbol) [0x38d9ab]
+	chromedriver!(No symbol) [0x39f75e]
+	chromedriver!(No symbol) [0x3a51d6]
+	chromedriver!(No symbol) [0x3811dc]
+	chromedriver!(No symbol) [0x39f4cc]
+	chromedriver!(No symbol) [0x41b514]
+	chromedriver!(No symbol) [0x3fd9b6]
+	chromedriver!(No symbol) [0x3d0339]
+	chromedriver!(No symbol) [0x3d10f4]
+	chromedriver!GetHandleVerifier [0x81fe04+274244]
+	chromedriver!GetHandleVerifier [0x81b459+26f899]
+	chromedriver!GetHandleVerifier [0x839bd5+28e015]
+	chromedriver!GetHandleVerifier [0x5d7188+2b5c8]
+	chromedriver!GetHandleVerifier [0x5df23d+3367d]
+	chromedriver!GetHandleVerifier [0x5c5138+19578]
+	chromedriver!GetHandleVerifier [0x5c5302+19742]
+	chromedriver!GetHandleVerifier [0x5ae48f+28cf]
+	KERNEL32!BaseThreadInitThunk [0x75855d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77bad81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77bad7a1+231]
+Traceback (most recent call last):
+  File "C:\Users\harsh\hackathon agent\extractors\scraper_devfolio.py", line 110, in _selenium_fallback
+    driver.get(LISTING_URL)
+  File "C:\Users\harsh\hackathon agent\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 470, in get
+    self.execute(Command.GET, {"url": url})
+  File "C:\Users\harsh\hackathon agent\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 450, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\harsh\hackathon agent\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: timeout: Timed out receiving message from renderer: 55.638
+  (Session info: chrome=147.0.7727.56)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x5bc733+10b73]
+	chromedriver!GetHandleVerifier [0x5bc864+10ca4]
+	chromedriver!(No symbol) [0x392100]
+	chromedriver!(No symbol) [0x3824c3]
+	chromedriver!(No symbol) [0x3821f5]
+	chromedriver!(No symbol) [0x380308]
+	chromedriver!(No symbol) [0x380b56]
+	chromedriver!(No symbol) [0x38d9ab]
+	chromedriver!(No symbol) [0x39f75e]
+	chromedriver!(No symbol) [0x3a51d6]
+	chromedriver!(No symbol) [0x3811dc]
+	chromedriver!(No symbol) [0x39f4cc]
+	chromedriver!(No symbol) [0x41b514]
+	chromedriver!(No symbol) [0x3fd9b6]
+	chromedriver!(No symbol) [0x3d0339]
+	chromedriver!(No symbol) [0x3d10f4]
+	chromedriver!GetHandleVerifier [0x81fe04+274244]
+	chromedriver!GetHandleVerifier [0x81b459+26f899]
+	chromedriver!GetHandleVerifier [0x839bd5+28e015]
+	chromedriver!GetHandleVerifier [0x5d7188+2b5c8]
+	chromedriver!GetHandleVerifier [0x5df23d+3367d]
+	chromedriver!GetHandleVerifier [0x5c5138+19578]
+	chromedriver!GetHandleVerifier [0x5c5302+19742]
+	chromedriver!GetHandleVerifier [0x5ae48f+28cf]
+	KERNEL32!BaseThreadInitThunk [0x75855d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77bad81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77bad7a1+231]
+
+2026-04-16 15:05:00,332 | INFO     | platform_runner | DEVFOLIO: scraped=0 filtered_tn=0 kept=0
+2026-04-16 15:05:00,332 | INFO     | platform_runner | [1/5] Extracting: https://www.knowafest.com/explore/events/2026/04/1602-energi
+2026-04-16 15:05:00,380 | INFO     | orchestrator | ============================================================
+2026-04-16 15:05:00,380 | INFO     | orchestrator | Agent starting for: https://www.knowafest.com/explore/events/2026/04/1602-energize-2026-rajalakshmi-institute-technology-hackathon-chennai
+2026-04-16 15:05:00,384 | INFO     | orchestrator | ============================================================
+2026-04-16 15:05:00,384 | INFO     | orchestrator | ── Cycle 1 / strategy: direct_extraction
+2026-04-16 15:05:00,388 | INFO     | strategy.direct | [Strategy 1] Direct Extraction — scanning page_text
+2026-04-16 15:10:22,408 | INFO     | orchestrator |   After cycle 1 → name='Energize 2026'  org='Rajalakshmi Institute of Technology'  email=''  phone='+91 6383078169'
+2026-04-16 15:10:22,412 | INFO     | orchestrator | ── Cycle 2 / strategy: description_analysis
+2026-04-16 15:10:22,415 | INFO     | strategy.description | [Strategy 2] Description Analysis
+2026-04-16 15:10:33,644 | INFO     | orchestrator |   After cycle 2 → name='Energize 2026'  org='Rajalakshmi Institute of Technology'  email=''  phone='+91 6383078169'
+2026-04-16 15:10:33,651 | INFO     | orchestrator | ── Cycle 3 / strategy: pattern_inference
+2026-04-16 15:10:33,651 | INFO     | strategy.pattern | [Strategy 3] Pattern Inference — implicit contact clues
+2026-04-16 15:10:45,036 | INFO     | orchestrator |   After cycle 3 → name='Energize 2026'  org='Rajalakshmi Institute of Technology'  email=''  phone='+91 6383078169'
+2026-04-16 15:10:45,036 | INFO     | orchestrator | ── Cycle 4 / strategy: poster_ocr
+2026-04-16 15:10:45,036 | INFO     | strategy.ocr | [Strategy 4] Poster OCR
+2026-04-16 15:10:45,036 | INFO     | orchestrator |   After cycle 4 → name='Energize 2026'  org='Rajalakshmi Institute of Technology'  email=''  phone='+91 6383078169'
+2026-04-16 15:10:45,036 | WARNING  | orchestrator | MAX_STRATEGY_CYCLES (4) reached — terminating.
+2026-04-16 15:10:45,048 | INFO     | orchestrator | ────────────────────────────────────────────────────────────
+2026-04-16 15:10:45,048 | INFO     | orchestrator | Agent finished. confidence=0.75  source=direct
+2026-04-16 15:10:45,053 | INFO     | orchestrator | Result: {'name': 'Energize 2026', 'organizer': 'Rajalakshmi Institute of Technology', 'email': '', 'phone': '+91 6383078169', 'source': 'direct', 'confidence': 0.75, 'strategies_tried': ['direct_extraction', 'description_analysis', 'pattern_inference', 'poster_ocr'], 'cycle_count': 4}
+2026-04-16 15:10:45,056 | INFO     | orchestrator | ============================================================
+2026-04-16 15:10:45,056 | INFO     | platform_runner | [2/5] Extracting: https://www.knowafest.com/explore/events/2026/03/2903-codeca
+2026-04-16 15:10:45,056 | INFO     | orchestrator | ============================================================
+2026-04-16 15:10:45,056 | INFO     | orchestrator | Agent starting for: https://www.knowafest.com/explore/events/2026/03/2903-codecarnival-2k26-simats-engineering-hackathon-chennai
+2026-04-16 15:10:45,056 | INFO     | orchestrator | ============================================================
+2026-04-16 15:10:45,064 | INFO     | orchestrator | ── Cycle 1 / strategy: direct_extraction
+2026-04-16 15:10:45,066 | INFO     | strategy.direct | [Strategy 1] Direct Extraction — scanning page_text
+2026-04-16 15:10:53,973 | INFO     | orchestrator |   After cycle 1 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 15:10:53,974 | INFO     | orchestrator | ── Cycle 2 / strategy: description_analysis
+2026-04-16 15:10:53,974 | INFO     | strategy.description | [Strategy 2] Description Analysis
+2026-04-16 15:11:08,028 | INFO     | orchestrator |   After cycle 2 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 15:11:08,029 | INFO     | orchestrator | ── Cycle 3 / strategy: pattern_inference
+2026-04-16 15:11:08,032 | INFO     | strategy.pattern | [Strategy 3] Pattern Inference — implicit contact clues
+2026-04-16 15:11:17,339 | INFO     | orchestrator |   After cycle 3 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 15:11:17,340 | INFO     | orchestrator | ── Cycle 4 / strategy: poster_ocr
+2026-04-16 15:11:17,344 | INFO     | strategy.ocr | [Strategy 4] Poster OCR
+2026-04-16 15:11:17,346 | INFO     | orchestrator |   After cycle 4 → name='CodeCarnival 2k26'  org='SIMATS Engineering'  email=''  phone='7904775513'
+2026-04-16 15:11:17,349 | WARNING  | orchestrator | MAX_STRATEGY_CYCLES (4) reached — terminating.
+2026-04-16 15:11:17,352 | INFO     | orchestrator | ────────────────────────────────────────────────────────────
+2026-04-16 15:11:17,353 | INFO     | orchestrator | Agent finished. confidence=0.75  source=direct
+2026-04-16 15:11:17,357 | INFO     | orchestrator | Result: {'name': 'CodeCarnival 2k26', 'organizer': 'SIMATS Engineering', 'email': '', 'phone': '7904775513', 'source': 'direct', 'confidence': 0.75, 'strategies_tried': ['direct_extraction', 'description_analysis', 'pattern_inference', 'poster_ocr'], 'cycle_count': 4}
+2026-04-16 15:11:17,358 | INFO     | orchestrator | ============================================================
+2026-04-16 15:11:17,360 | INFO     | platform_runner | [3/5] Extracting: https://www.knowafest.com/explore/events/2026/03/1384-hackhu
+2026-04-16 15:11:17,361 | INFO     | orchestrator | ============================================================
+2026-04-16 15:11:17,363 | INFO     | orchestrator | Agent starting for: https://www.knowafest.com/explore/events/2026/03/1384-hackhustle-2-0-saveetha-engineering-college-hackathon-chennai
+2026-04-16 15:11:17,365 | INFO     | orchestrator | ============================================================
+2026-04-16 15:11:17,366 | INFO     | orchestrator | ── Cycle 1 / strategy: direct_extraction
+2026-04-16 15:11:17,368 | INFO     | strategy.direct | [Strategy 1] Direct Extraction — scanning page_text
+2026-04-16 15:11:28,727 | INFO     | orchestrator |   After cycle 1 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 15:11:28,728 | INFO     | orchestrator | ── Cycle 2 / strategy: description_analysis
+2026-04-16 15:11:28,728 | INFO     | strategy.description | [Strategy 2] Description Analysis
+2026-04-16 15:11:37,955 | INFO     | orchestrator |   After cycle 2 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 15:11:37,956 | INFO     | orchestrator | ── Cycle 3 / strategy: pattern_inference
+2026-04-16 15:11:37,956 | INFO     | strategy.pattern | [Strategy 3] Pattern Inference — implicit contact clues
+2026-04-16 15:11:47,505 | INFO     | orchestrator |   After cycle 3 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 15:11:47,506 | INFO     | orchestrator | ── Cycle 4 / strategy: poster_ocr
+2026-04-16 15:11:47,509 | INFO     | strategy.ocr | [Strategy 4] Poster OCR
+2026-04-16 15:11:47,509 | INFO     | orchestrator |   After cycle 4 → name='HACKHUSTLE 2.0'  org='Saveetha Engineering College'  email=''  phone='+91 9959277466'
+2026-04-16 15:11:47,513 | WARNING  | orchestrator | MAX_STRATEGY_CYCLES (4) reached — terminating.
+2026-04-16 15:11:47,513 | INFO     | orchestrator | ────────────────────────────────────────────────────────────
+2026-04-16 15:11:47,515 | INFO     | orchestrator | Agent finished. confidence=0.75  source=direct
+2026-04-16 15:11:47,516 | INFO     | orchestrator | Result: {'name': 'HACKHUSTLE 2.0', 'organizer': 'Saveetha Engineering College', 'email': '', 'phone': '+91 9959277466', 'source': 'direct', 'confidence': 0.75, 'strategies_tried': ['direct_extraction', 'description_analysis', 'pattern_inference', 'poster_ocr'], 'cycle_count': 4}
+2026-04-16 15:11:47,521 | INFO     | orchestrator | ============================================================
+2026-04-16 15:11:47,522 | INFO     | platform_runner | [4/5] Extracting: https://unstop.com/hackathons
+2026-04-16 15:11:47,524 | INFO     | orchestrator | ============================================================
+2026-04-16 15:11:47,525 | INFO     | orchestrator | Agent starting for: https://unstop.com/hackathons
+2026-04-16 15:11:47,527 | INFO     | orchestrator | ============================================================
+2026-04-16 15:11:47,528 | INFO     | orchestrator | ── Cycle 1 / strategy: direct_extraction
+2026-04-16 15:11:47,530 | INFO     | strategy.direct | [Strategy 1] Direct Extraction — scanning page_text
+2026-04-16 15:11:56,737 | INFO     | orchestrator |   After cycle 1 → name=''  org='2540+ Hackathons in India'  email=''  phone=''
+2026-04-16 15:11:56,738 | INFO     | orchestrator | ── Cycle 2 / strategy: description_analysis
+2026-04-16 15:11:56,738 | INFO     | strategy.description | [Strategy 2] Description Analysis
+2026-04-16 15:11:56,742 | INFO     | orchestrator |   After cycle 2 → name=''  org='2540+ Hackathons in India'  email=''  phone=''
+2026-04-16 15:11:56,742 | INFO     | orchestrator | ── Cycle 3 / strategy: pattern_inference
+2026-04-16 15:11:56,747 | INFO     | strategy.pattern | [Strategy 3] Pattern Inference — implicit contact clues
+2026-04-16 15:12:06,724 | INFO     | orchestrator |   After cycle 3 → name='Kon Banega Code Master – Technical Quiz Competition | CODEFLIX'  org='2540+ Hackathons in India'  email=''  phone=''
+2026-04-16 15:12:06,724 | INFO     | orchestrator | ── Cycle 4 / strategy: poster_ocr
+2026-04-16 15:12:06,724 | INFO     | strategy.ocr | [Strategy 4] Poster OCR
+2026-04-16 15:12:06,729 | INFO     | orchestrator |   After cycle 4 → name='Kon Banega Code Master – Technical Quiz Competition | CODEFLIX'  org='2540+ Hackathons in India'  email=''  phone=''
+2026-04-16 15:12:06,729 | WARNING  | orchestrator | MAX_STRATEGY_CYCLES (4) reached — terminating.
+2026-04-16 15:12:06,733 | INFO     | orchestrator | ────────────────────────────────────────────────────────────
+2026-04-16 15:12:06,733 | INFO     | orchestrator | Agent finished. confidence=0.40  source=direct
+2026-04-16 15:12:06,737 | INFO     | orchestrator | Result: {'name': 'Kon Banega Code Master – Technical Quiz Competition | CODEFLIX', 'organizer': '2540+ Hackathons in India', 'email': '', 'phone': '', 'source': 'direct', 'confidence': 0.4, 'strategies_tried': ['direct_extraction', 'description_analysis', 'pattern_inference', 'poster_ocr'], 'cycle_count': 4}
+2026-04-16 15:12:06,737 | INFO     | orchestrator | ============================================================
+2026-04-16 15:12:06,742 | INFO     | platform_runner | [5/5] Extracting: https://unstop.com/hackathons/hackaithon-2026-joy-university
+2026-04-16 15:12:06,744 | INFO     | orchestrator | ============================================================
+2026-04-16 15:12:06,745 | INFO     | orchestrator | Agent starting for: https://unstop.com/hackathons/hackaithon-2026-joy-university-1675805
+2026-04-16 15:12:06,747 | INFO     | orchestrator | ============================================================
+2026-04-16 15:12:06,747 | INFO     | orchestrator | ── Cycle 1 / strategy: direct_extraction
+2026-04-16 15:12:06,749 | INFO     | strategy.direct | [Strategy 1] Direct Extraction — scanning page_text
+2026-04-16 15:12:17,895 | INFO     | orchestrator |   After cycle 1 → name='HackAIthon 2026'  org='Sphere Hive, KVG College of Engineering and Startup Lab, Joy University'  email=''  phone=''
+2026-04-16 15:12:17,895 | INFO     | orchestrator | ── Cycle 2 / strategy: description_analysis
+2026-04-16 15:12:17,895 | INFO     | strategy.description | [Strategy 2] Description Analysis
+2026-04-16 15:12:24,411 | INFO     | orchestrator |   After cycle 2 → name='HackAIthon 2026'  org='Sphere Hive, KVG College of Engineering and Startup Lab, Joy University'  email=''  phone=''
+2026-04-16 15:12:24,411 | INFO     | orchestrator | ── Cycle 3 / strategy: pattern_inference
+2026-04-16 15:12:24,411 | INFO     | strategy.pattern | [Strategy 3] Pattern Inference — implicit contact clues
+2026-04-16 15:12:32,764 | INFO     | orchestrator |   After cycle 3 → name='HackAIthon 2026'  org='Sphere Hive, KVG College of Engineering and Startup Lab, Joy University'  email=''  phone=''
+2026-04-16 15:12:32,764 | INFO     | orchestrator | ── Cycle 4 / strategy: poster_ocr
+2026-04-16 15:12:32,764 | INFO     | strategy.ocr | [Strategy 4] Poster OCR
+2026-04-16 15:12:32,770 | INFO     | orchestrator |   After cycle 4 → name='HackAIthon 2026'  org='Sphere Hive, KVG College of Engineering and Startup Lab, Joy University'  email=''  phone=''
+2026-04-16 15:12:32,772 | WARNING  | orchestrator | MAX_STRATEGY_CYCLES (4) reached — terminating.
+2026-04-16 15:12:32,772 | INFO     | orchestrator | ────────────────────────────────────────────────────────────
+2026-04-16 15:12:32,772 | INFO     | orchestrator | Agent finished. confidence=0.40  source=direct
+2026-04-16 15:12:32,772 | INFO     | orchestrator | Result: {'name': 'HackAIthon 2026', 'organizer': 'Sphere Hive, KVG College of Engineering and Startup Lab, Joy University', 'email': '', 'phone': '', 'source': 'direct', 'confidence': 0.4, 'strategies_tried': ['direct_extraction', 'description_analysis', 'pattern_inference', 'poster_ocr'], 'cycle_count': 4}
+2026-04-16 15:12:32,778 | INFO     | orchestrator | ============================================================

@@ -49,5 +49,39 @@
     "cycle_count": 4,
     "platform": "knowafest",
     "url": "https://www.knowafest.com/explore/events/2026/03/1384-hackhustle-2-0-saveetha-engineering-college-hackathon-chennai"
+  },
+  {
+    "name": "Kon Banega Code Master – Technical Quiz Competition | CODEFLIX",
+    "organizer": "2540+ Hackathons in India",
+    "email": "",
+    "phone": "",
+    "source": "direct",
+    "confidence": 0.4,
+    "strategies_tried": [
+      "direct_extraction",
+      "description_analysis",
+      "pattern_inference",
+      "poster_ocr"
+    ],
+    "cycle_count": 4,
+    "platform": "unstop",
+    "url": "https://unstop.com/hackathons"
+  },
+  {
+    "name": "HackAIthon 2026",
+    "organizer": "Sphere Hive, KVG College of Engineering and Startup Lab, Joy University",
+    "email": "",
+    "phone": "",
+    "source": "direct",
+    "confidence": 0.4,
+    "strategies_tried": [
+      "direct_extraction",
+      "description_analysis",
+      "pattern_inference",
+      "poster_ocr"
+    ],
+    "cycle_count": 4,
+    "platform": "unstop",
+    "url": "https://unstop.com/hackathons/hackaithon-2026-joy-university-1675805"
   }
 ]
